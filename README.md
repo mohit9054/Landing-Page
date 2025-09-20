@@ -26,5 +26,3 @@ Built with **HTML5, CSS3, and JavaScript**, this project demonstrates a clean an
 - **Google Fonts** – Poppins & Inter typography  
 
 ---
-
-## 📂 Project Structure
